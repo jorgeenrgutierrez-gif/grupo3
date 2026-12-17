@@ -52,9 +52,9 @@ window.GRUPO3 = {
       app:  "https://emoscope.javierhenao.com/",
       repo: "https://github.com/javier-henao/emoscope",
       documentos: [
-        { titulo: "Informe de propuesta de proyecto",               tipo: "Informe", archivo: "" },
-        { titulo: "Mapa 1 · Desarrollo de software y metodología ágil", tipo: "Mapa",    archivo: "" },
-        { titulo: "Mapa 2 · Pipeline y etapas de despliegue",        tipo: "Mapa",    archivo: "" }
+        { titulo: "Informe final del proyecto",                      tipo: "Informe", archivo: "https://drive.google.com/file/d/1xXaY6O1Lmx3z4tFbl7TPTa5Unj1J6IsN/view" },
+        { titulo: "Mapa 1 · Desarrollo de software y metodología ágil", tipo: "Mapa",    archivo: "https://drive.google.com/file/d/1xXTjimCw-DASp5i7BlHHDQLaqlfXBY00/view" },
+        { titulo: "Mapa 2 · Pipeline y etapas de despliegue",        tipo: "Mapa",    archivo: "https://drive.google.com/file/d/1psiwVYS5ESN11ekKy91kAla70kmHaX0U/view" }
       ]
     },
 
