@@ -1,0 +1,1 @@
+Sube aquí el PDF del informe de la versión 2 de UAO Neumonía y escribe su ruta en entregables.js.
