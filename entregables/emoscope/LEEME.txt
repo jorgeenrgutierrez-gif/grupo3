@@ -1,0 +1,1 @@
+Sube aquí los PDF de EmoScope (informe de propuesta, mapa 1 y mapa 2) y escribe su ruta en entregables.js.
